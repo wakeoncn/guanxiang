@@ -1,0 +1,31 @@
+# Secrets and local environment
+**/.env
+**/.env.local
+**/.guanxiang/
+skills/db-analysis/config.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Runtime data
+backend/uploads/
+backend/staging/
+backend/data/
+backend/dev/*.sqlite
+backend/dev/*.sqlite-shm
+backend/dev/*.sqlite-wal
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,25 @@
+# P0 infrastructure
+pymysql>=1.1.1
+python-dotenv>=1.0.1
+
+# Multi-database query sources + PostgreSQL system DB
+cryptography>=42          # AES-256-GCM for datasource passwords
+psycopg[binary]>=3.2      # PostgreSQL
+oracledb>=2.5             # Oracle (thin mode)
+pymssql>=2.3              # SQL Server
+
+# P2 query engine
+openpyxl>=3.1.0      # semantic layer xlsx parsing
+xlrd>=2.0.1          # legacy .xls uploads
+sqlglot>=26.0        # SQL AST validation
+
+# P3 web backend (FastAPI + SSE)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27          # TestClient
+python-multipart>=0.0.9   # multipart uploads
+
+# P6 JWT sessions
+PyJWT>=2.8
+
+# Test runner (used by the documented verification commands)
