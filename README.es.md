@@ -1,4 +1,4 @@
-# Guanxiang · Guanxiang Open
+# GuanXiang · GuanXiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
@@ -6,7 +6,7 @@
 
 **Haga una pregunta a los datos en una frase y obtenga un informe de análisis listo para reenviar.**
 
-Guanxiang es una plataforma empresarial de consulta de datos con IA que puede desplegarse
+GuanXiang es una plataforma empresarial de consulta de datos con IA que puede desplegarse
 en modo privado: se conecta a las bases de datos existentes, permite formular preguntas en
 lenguaje natural y genera automáticamente KPI, gráficos e informes listos para reenviar.
 Todas las consultas son de solo lectura, los permisos se inyectan desde el servidor y todo
@@ -208,4 +208,4 @@ la licencia. El software es gratuito; los servicios de implementación —instal
 despliegue, incorporación de datos, modelado semántico, configuración de permisos y soporte
 continuo— se ofrecen según necesidad ([wakeon.cn](https://www.wakeon.cn/)).
 
-Copyright (C) 2026 Guanxiang (wakeon.cn).
+Copyright (C) 2026 GuanXiang (wakeon.cn).

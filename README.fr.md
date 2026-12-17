@@ -1,4 +1,4 @@
-# Guanxiang · Guanxiang Open
+# GuanXiang · GuanXiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
@@ -6,7 +6,7 @@
 
 **Posez une question à vos données en une phrase et obtenez un rapport d'analyse directement transférable.**
 
-Guanxiang est une plateforme d'interrogation des données par IA d'entreprise, déployable
+GuanXiang est une plateforme d'interrogation des données par IA d'entreprise, déployable
 en privé : connectez vos bases de données existantes, posez vos questions en langage
 naturel et générez automatiquement des KPI, des graphiques et des rapports transférables.
 Toutes les requêtes sont en lecture seule, les permissions sont injectées côté serveur et
@@ -165,4 +165,4 @@ d'implémentation (installation et déploiement, intégration des données, mod�
 sémantique, configuration des permissions et support continu) sont fournis à la demande
 ([wakeon.cn](https://www.wakeon.cn/)).
 
-Copyright (C) 2026 Guanxiang (wakeon.cn).
+Copyright (C) 2026 GuanXiang (wakeon.cn).

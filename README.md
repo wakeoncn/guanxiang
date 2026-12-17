@@ -1,4 +1,4 @@
-# 观象问数 · Guanxiang Open
+# 观象问数 · GuanXiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
@@ -6,7 +6,7 @@
 
 **用一句话问数据，拿到可以直接转发的分析报告。**
 
-观象问数（Guanxiang）是一个可私有化部署的企业 AI 问数平台：接入现有数据库，
+观象问数（GuanXiang）是一个可私有化部署的企业 AI 问数平台：接入现有数据库，
 用自然语言提问，自动生成 KPI、图表与可转发报告。所有查询只读、权限由服务端注入、
 全过程可审计。
 

@@ -1,4 +1,4 @@
-# Guanxiang Open
+# GuanXiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
@@ -6,7 +6,7 @@
 
 **Ask your data in one sentence and get an analysis report you can forward as-is.**
 
-Guanxiang is a self-hostable enterprise AI data-Q&A platform: connect your existing
+GuanXiang is a self-hostable enterprise AI data-Q&A platform: connect your existing
 database, ask questions in natural language, and automatically generate KPIs, charts,
 and forwardable reports. All queries are read-only, permissions are injected
 server-side, and the entire process is auditable.
@@ -204,4 +204,4 @@ is free; implementation services such as installation and deployment, data onboa
 semantic modeling, permission configuration, and ongoing support are available on demand
 ([wakeon.cn](https://www.wakeon.cn/)).
 
-Copyright (C) 2026 Guanxiang (wakeon.cn).
+Copyright (C) 2026 GuanXiang (wakeon.cn).

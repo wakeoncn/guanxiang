@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in Guanxiang Open. Please read this before opening an
+Thanks for your interest in GuanXiang Open. Please read this before opening an
 issue or pull request.
 
 ## Reporting problems

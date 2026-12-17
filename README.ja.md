@@ -1,4 +1,4 @@
-# Guanxiang · Guanxiang Open
+# GuanXiang · GuanXiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
@@ -6,7 +6,7 @@
 
 **一文でデータに問いかけ、そのまま共有できる分析レポートを手に入れる。**
 
-Guanxiang は、プライベートデプロイ可能な企業向け AI データQ&A プラットフォームです。既存のデータベースに接続し、
+GuanXiang は、プライベートデプロイ可能な企業向け AI データQ&A プラットフォームです。既存のデータベースに接続し、
 自然言語で質問すると、KPI・グラフ・共有可能なレポートを自動生成します。すべてのクエリは読み取り専用で、
 権限はサーバー側で注入され、全プロセスを監査できます。
 
@@ -172,4 +172,4 @@ cd backend && .venv/Scripts/python scripts/preflight.py --production
 対応するソースコードを提供する必要があります。ソフトウェアは無料です。インストール／デプロイ、データ接続、セマンティックモデリング、権限設定、継続サポートなどの導入サービスは
 必要に応じて提供します（[wakeon.cn](https://www.wakeon.cn/)）。
 
-Copyright (C) 2026 Guanxiang (wakeon.cn)。
+Copyright (C) 2026 GuanXiang (wakeon.cn)。

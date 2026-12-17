@@ -1,4 +1,4 @@
-# Guanxiang · Guanxiang Open
+# GuanXiang · GuanXiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
@@ -6,7 +6,7 @@
 
 **Stellen Sie Ihre Daten in einem Satz und erhalten Sie einen direkt weiterleitbaren Analysebericht.**
 
-Guanxiang ist eine selbst hostbare Enterprise-KI-Plattform für Datenabfragen: Sie binden Ihre
+GuanXiang ist eine selbst hostbare Enterprise-KI-Plattform für Datenabfragen: Sie binden Ihre
 bestehenden Datenbanken an, stellen Fragen in natürlicher Sprache und erhalten automatisch
 KPI, Diagramme und weiterleitbare Berichte. Alle Abfragen sind schreibgeschützt, die
 Berechtigungen werden serverseitig injiziert, und der gesamte Prozess ist auditierbar.
@@ -209,4 +209,4 @@ wie Installation und Bereitstellung, Datenanbindung, semantische Modellierung,
 Berechtigungskonfiguration und laufende Unterstützung werden nach Bedarf angeboten
 ([wakeon.cn](https://www.wakeon.cn/)).
 
-Copyright (C) 2026 Guanxiang (wakeon.cn).
+Copyright (C) 2026 GuanXiang (wakeon.cn).
