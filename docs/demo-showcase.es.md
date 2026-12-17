@@ -25,11 +25,11 @@ recurrentes, recompra, y concentración por categoría y marca.
 - ¿Cuántas personas y cuánto GMV aporta cada tramo de frecuencia de compra
   (1 / 2-3 / 4-5 / 6+)?
 
-![Tendencia del ecommerce a 24 meses](assets/demo/ecommerce/01.webp)
+![Tendencia del ecommerce a 24 meses](assets/demo/es/ecommerce/01.webp)
 
-![Comparación de cumplimiento entre plataformas de ecommerce](assets/demo/ecommerce/10.webp)
+![Comparación de cumplimiento entre plataformas de ecommerce](assets/demo/es/ecommerce/10.webp)
 
-![Segmentación de usuarios del ecommerce por frecuencia](assets/demo/ecommerce/20.webp)
+![Segmentación de usuarios del ecommerce por frecuencia](assets/demo/es/ecommerce/20.webp)
 
 ---
 
@@ -44,11 +44,11 @@ roturas de stock, coste de almacenamiento y cumplimiento.
 - ¿Cómo son la tasa de cumplimiento de la fecha comprometida y la distribución de retrasos
   en los envíos? ¿En qué tipo de pedidos se producen principalmente los retrasos?
 
-![Tendencia de compras de la cadena de suministro](assets/demo/supply/01.webp)
+![Tendencia de compras de la cadena de suministro](assets/demo/es/supply/01.webp)
 
-![Inventario ABC de la cadena de suministro](assets/demo/supply/10.webp)
+![Inventario ABC de la cadena de suministro](assets/demo/es/supply/10.webp)
 
-![Cumplimiento de la cadena de suministro](assets/demo/supply/20.webp)
+![Cumplimiento de la cadena de suministro](assets/demo/es/supply/20.webp)
 
 ---
 
@@ -64,11 +64,11 @@ recompra, RFM, el embudo de oportunidades y las visitas.
 - ¿Qué diferencias hay en la tasa de conversión por origen de oportunidad? ¿La frecuencia
   de visitas se correlaciona positivamente con el cierre?
 
-![Tendencia de cumplimiento comercial](assets/demo/sales/01.webp)
+![Tendencia de cumplimiento comercial](assets/demo/es/sales/01.webp)
 
-![Segmentación de clientes comerciales](assets/demo/sales/10.webp)
+![Segmentación de clientes comerciales](assets/demo/es/sales/10.webp)
 
-![Conversión de visitas comerciales](assets/demo/sales/20.webp)
+![Conversión de visitas comerciales](assets/demo/es/sales/20.webp)
 
 ---
 
@@ -84,11 +84,11 @@ OEE, rendimiento, paradas, mantenimiento y coste de materiales.
 - ¿Cómo son el OEE, las causas de parada y el efecto del mantenimiento? ¿El mantenimiento
   preventivo reduce las averías?
 
-![Tendencia de producción](assets/demo/manufacturing/01.webp)
+![Tendencia de producción](assets/demo/es/manufacturing/01.webp)
 
-![Pareto de calidad de producción](assets/demo/manufacturing/10.webp)
+![Pareto de calidad de producción](assets/demo/es/manufacturing/10.webp)
 
-![OEE de producción](assets/demo/manufacturing/20.webp)
+![OEE de producción](assets/demo/es/manufacturing/20.webp)
 
 ---
 
@@ -104,11 +104,11 @@ SOV, precios de la competencia y eficiencia de campañas.
 - ¿Qué diferencias de ROI hay entre tipos de campaña y temas de contenido? ¿Cómo planificar
   la siguiente?
 
-![ROI de canales de marketing](assets/demo/market/01.webp)
+![ROI de canales de marketing](assets/demo/es/market/01.webp)
 
-![Cuota de marca en el mercado](assets/demo/market/10.webp)
+![Cuota de marca en el mercado](assets/demo/es/market/10.webp)
 
-![Eficiencia de campañas de marketing](assets/demo/market/20.webp)
+![Eficiencia de campañas de marketing](assets/demo/es/market/20.webp)
 
 ---
 
@@ -123,11 +123,11 @@ tareas, coste de personal, carga por puesto y automatización.
 - Tras aumentar la cobertura de automatización, ¿cuánto baja la duración de los procesos?
   ¿Qué tres procesos cambiar primero?
 
-![Duración de aprobaciones laborales](assets/demo/work/01.webp)
+![Duración de aprobaciones laborales](assets/demo/es/work/01.webp)
 
-![Carga por puesto de trabajo](assets/demo/work/10.webp)
+![Carga por puesto de trabajo](assets/demo/es/work/10.webp)
 
-![Automatización laboral](assets/demo/work/20.webp)
+![Automatización laboral](assets/demo/es/work/20.webp)
 
 ---
 
@@ -143,11 +143,11 @@ ingresos/cuentas por cobrar, atribución del margen bruto, gastos y flujo de caj
 - ¿Cómo son el DSO, la tasa de cobro y la estacionalidad del flujo de caja? ¿Qué tres
   indicadores priorizar?
 
-![Antigüedad de saldos financieros](assets/demo/finance/01.webp)
+![Antigüedad de saldos financieros](assets/demo/es/finance/01.webp)
 
-![Atribución del margen bruto financiero](assets/demo/finance/10.webp)
+![Atribución del margen bruto financiero](assets/demo/es/finance/10.webp)
 
-![DSO financiero](assets/demo/finance/20.webp)
+![DSO financiero](assets/demo/es/finance/20.webp)
 
 ---
 
@@ -163,11 +163,11 @@ promociones, conflictos de canal y ubicación.
 - ¿Cómo son el impulso de las promociones y el rendimiento marginal decreciente? ¿Qué
   tiendas/categorías merece la pena seguir apoyando?
 
-![Ventas por tienda del canal](assets/demo/channel/01.webp)
+![Ventas por tienda del canal](assets/demo/es/channel/01.webp)
 
-![Rampa de nuevas tiendas del canal](assets/demo/channel/10.webp)
+![Rampa de nuevas tiendas del canal](assets/demo/es/channel/10.webp)
 
-![Promociones del canal](assets/demo/channel/20.webp)
+![Promociones del canal](assets/demo/es/channel/20.webp)
 
 ---
 

@@ -26,11 +26,11 @@ Wiederkauf sowie Kategorie- und Markenkonzentration.
 - Wie hoch sind Personenzahl und GMV-Beitrag je Bestellfrequenzstufe
   (1 / 2-3 / 4-5 / 6+)?
 
-![E-Commerce-Trend über 24 Monate](assets/demo/ecommerce/01.webp)
+![E-Commerce-Trend über 24 Monate](assets/demo/de/ecommerce/01.webp)
 
-![Vergleich der Erfüllung zwischen E-Commerce-Plattformen](assets/demo/ecommerce/10.webp)
+![Vergleich der Erfüllung zwischen E-Commerce-Plattformen](assets/demo/de/ecommerce/10.webp)
 
-![E-Commerce-Benutzer nach Bestellfrequenz](assets/demo/ecommerce/20.webp)
+![E-Commerce-Benutzer nach Bestellfrequenz](assets/demo/de/ecommerce/20.webp)
 
 ---
 
@@ -45,11 +45,11 @@ Fehlbeständen, Lagerkosten und Erfüllung.
 - Wie hoch sind die Termintreue und die Verteilung der Versandverzögerungen? Bei welcher
   Bestellart treten Verzögerungen überwiegend auf?
 
-![Einkaufstrend in der Lieferkette](assets/demo/supply/01.webp)
+![Einkaufstrend in der Lieferkette](assets/demo/de/supply/01.webp)
 
-![ABC-Bestand in der Lieferkette](assets/demo/supply/10.webp)
+![ABC-Bestand in der Lieferkette](assets/demo/de/supply/10.webp)
 
-![Erfüllung in der Lieferkette](assets/demo/supply/20.webp)
+![Erfüllung in der Lieferkette](assets/demo/de/supply/20.webp)
 
 ---
 
@@ -65,11 +65,11 @@ Wiederkauf, RFM, Lead-Trichter und Besuchen.
 - Wie groß sind die Unterschiede der Conversion-Raten nach Lead-Quelle? Korreliert die
   Besuchshäufigkeit positiv mit dem Abschluss?
 
-![Trend der Vertriebszielerreichung](assets/demo/sales/01.webp)
+![Trend der Vertriebszielerreichung](assets/demo/de/sales/01.webp)
 
-![Kundensegmentierung im Vertrieb](assets/demo/sales/10.webp)
+![Kundensegmentierung im Vertrieb](assets/demo/de/sales/10.webp)
 
-![Besuchs-Conversion im Vertrieb](assets/demo/sales/20.webp)
+![Besuchs-Conversion im Vertrieb](assets/demo/de/sales/20.webp)
 
 ---
 
@@ -84,11 +84,11 @@ Ausbeute, Stillständen, Wartung und Materialkosten.
 - Wie stehen OEE, Stillstandsgründe und Wartungswirkung zueinander? Senkt vorbeugende
   Wartung die Ausfälle?
 
-![Produktionstrend](assets/demo/manufacturing/01.webp)
+![Produktionstrend](assets/demo/de/manufacturing/01.webp)
 
-![Qualitäts-Pareto in der Produktion](assets/demo/manufacturing/10.webp)
+![Qualitäts-Pareto in der Produktion](assets/demo/de/manufacturing/10.webp)
 
-![OEE in der Produktion](assets/demo/manufacturing/20.webp)
+![OEE in der Produktion](assets/demo/de/manufacturing/20.webp)
 
 ---
 
@@ -104,11 +104,11 @@ Wettbewerbspreisen und Kampagneneffizienz.
 - Wie unterscheidet sich der ROI nach Kampagnenart/Inhaltsthema? Wie sollte die nächste
   Kampagne geplant werden?
 
-![Kanal-ROI im Marketing](assets/demo/market/01.webp)
+![Kanal-ROI im Marketing](assets/demo/de/market/01.webp)
 
-![Markenanteil im Marketing](assets/demo/market/10.webp)
+![Markenanteil im Marketing](assets/demo/de/market/10.webp)
 
-![Kampagneneffizienz im Marketing](assets/demo/market/20.webp)
+![Kampagneneffizienz im Marketing](assets/demo/de/market/20.webp)
 
 ---
 
@@ -123,11 +123,11 @@ Aufgabenpünktlichkeit, Personalkosten, Stellenbelastung und Automatisierung.
 - Um wie viel sinkt die Prozessdauer, wenn die Automatisierungsabdeckung steigt? Welche
   drei Prozesse zuerst ändern?
 
-![Genehmigungsdauer bei der Arbeit](assets/demo/work/01.webp)
+![Genehmigungsdauer bei der Arbeit](assets/demo/de/work/01.webp)
 
-![Stellenbelastung bei der Arbeit](assets/demo/work/10.webp)
+![Stellenbelastung bei der Arbeit](assets/demo/de/work/10.webp)
 
-![Automatisierung bei der Arbeit](assets/demo/work/20.webp)
+![Automatisierung bei der Arbeit](assets/demo/de/work/20.webp)
 
 ---
 
@@ -143,11 +143,11 @@ Erlösen/Forderungen, Bruttomargenattribution, Kosten und Cashflow.
 - Wie sehen DSO, Zahlungsquote und saisonaler Cashflow aus? Welche drei Kennzahlen zuerst
   angehen?
 
-![Forderungsalterung im Finanzbereich](assets/demo/finance/01.webp)
+![Forderungsalterung im Finanzbereich](assets/demo/de/finance/01.webp)
 
-![Bruttomargenattribution im Finanzbereich](assets/demo/finance/10.webp)
+![Bruttomargenattribution im Finanzbereich](assets/demo/de/finance/10.webp)
 
-![DSO im Finanzbereich](assets/demo/finance/20.webp)
+![DSO im Finanzbereich](assets/demo/de/finance/20.webp)
 
 ---
 
@@ -163,11 +163,11 @@ Abverkauf, Lagerumschlag, Promotion, Kanalkonflikten und Standortwahl.
 - Wie wirken Promotion-Anreize und abnehmender Grenznutzen? In welche Filialen/Kategorien
   lohnt sich weiter zu investieren?
 
-![Umsatz pro Filiale im Kanal](assets/demo/channel/01.webp)
+![Umsatz pro Filiale im Kanal](assets/demo/de/channel/01.webp)
 
-![Anlaufkurve neuer Filialen im Kanal](assets/demo/channel/10.webp)
+![Anlaufkurve neuer Filialen im Kanal](assets/demo/de/channel/10.webp)
 
-![Promotion im Kanal](assets/demo/channel/20.webp)
+![Promotion im Kanal](assets/demo/de/channel/20.webp)
 
 ---
 

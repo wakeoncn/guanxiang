@@ -18,11 +18,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - 各プラットフォームの配送時間、遅延率、キャンセル率の違いは？
 - ユーザーの注文頻度別（1 / 2-3 / 4-5 / 6+）の人数と GMV 貢献は？
 
-![EC の24か月推移](assets/demo/ecommerce/01.webp)
+![EC の24か月推移](assets/demo/ja/ecommerce/01.webp)
 
-![EC プラットフォームの納品比較](assets/demo/ecommerce/10.webp)
+![EC プラットフォームの納品比較](assets/demo/ja/ecommerce/10.webp)
 
-![EC ユーザーの頻度セグメント](assets/demo/ecommerce/20.webp)
+![EC ユーザーの頻度セグメント](assets/demo/ja/ecommerce/20.webp)
 
 ---
 
@@ -34,11 +34,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - A / B / C の3区分の SKU 在庫金額構成比は 80/20 の法則に合っていますか？
 - 納期約束の達成率と出荷遅延の分布は？遅延は主にどの種類の注文で発生していますか？
 
-![サプライチェーンの購買推移](assets/demo/supply/01.webp)
+![サプライチェーンの購買推移](assets/demo/ja/supply/01.webp)
 
-![サプライチェーン ABC 在庫](assets/demo/supply/10.webp)
+![サプライチェーン ABC 在庫](assets/demo/ja/supply/10.webp)
 
-![サプライチェーン納品](assets/demo/supply/20.webp)
+![サプライチェーン納品](assets/demo/ja/supply/20.webp)
 
 ---
 
@@ -50,11 +50,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - 顧客の ABC セグメントと RFM は？高価値顧客はどの組織に集中していますか？
 - リードソース別の転換率の差はどのくらいですか？訪問頻度と成約には正の相関がありますか？
 
-![営業達成の推移](assets/demo/sales/01.webp)
+![営業達成の推移](assets/demo/ja/sales/01.webp)
 
-![営業の顧客セグメント](assets/demo/sales/10.webp)
+![営業の顧客セグメント](assets/demo/ja/sales/10.webp)
 
-![営業訪問の成約転換](assets/demo/sales/20.webp)
+![営業訪問の成約転換](assets/demo/ja/sales/20.webp)
 
 ---
 
@@ -66,11 +66,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - 歩留まりと不良の Pareto は？主な不良種類は何ですか？
 - OEE、停止原因、保全効果は？予防保全は故障を減らしていますか？
 
-![製造の生産量推移](assets/demo/manufacturing/01.webp)
+![製造の生産量推移](assets/demo/ja/manufacturing/01.webp)
 
-![製造品質の Pareto](assets/demo/manufacturing/10.webp)
+![製造品質の Pareto](assets/demo/ja/manufacturing/10.webp)
 
-![製造の OEE](assets/demo/manufacturing/20.webp)
+![製造の OEE](assets/demo/ja/manufacturing/20.webp)
 
 ---
 
@@ -82,11 +82,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - 自社ブランドのシェアはどう変化しましたか？競合の値下げはシェアにどの程度影響しましたか？
 - キャンペーン種別／コンテンツテーマ別の ROI の差は？次のキャンペーンはどう計画すべきですか？
 
-![マーケティングチャネルの ROI](assets/demo/market/01.webp)
+![マーケティングチャネルの ROI](assets/demo/ja/market/01.webp)
 
-![マーケティングのブランドシェア](assets/demo/market/10.webp)
+![マーケティングのブランドシェア](assets/demo/ja/market/10.webp)
 
-![マーケティングのキャンペーン効率](assets/demo/market/20.webp)
+![マーケティングのキャンペーン効率](assets/demo/ja/market/20.webp)
 
 ---
 
@@ -98,11 +98,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - 承認の平均所要時間、滞留ノード、滞留分布は？
 - 自動化率の向上により、プロセス時間はどの程度短縮されましたか？まずどの3つのプロセスを改善すべきですか？
 
-![業務の承認所要時間](assets/demo/work/01.webp)
+![業務の承認所要時間](assets/demo/ja/work/01.webp)
 
-![業務の職位負荷](assets/demo/work/10.webp)
+![業務の職位負荷](assets/demo/ja/work/10.webp)
 
-![業務の自動化](assets/demo/work/20.webp)
+![業務の自動化](assets/demo/ja/work/20.webp)
 
 ---
 
@@ -114,11 +114,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - 粗利の低下は収入構成、調達価格、値引きのどれによるものですか？それぞれどの程度寄与していますか？
 - DSO、回収率、キャッシュフローの季節性は？まずどの3つの指標に注目すべきですか？
 
-![財務の債権年齢](assets/demo/finance/01.webp)
+![財務の債権年齢](assets/demo/ja/finance/01.webp)
 
-![財務の粗利要因分解](assets/demo/finance/10.webp)
+![財務の粗利要因分解](assets/demo/ja/finance/10.webp)
 
-![財務の DSO](assets/demo/finance/20.webp)
+![財務の DSO](assets/demo/ja/finance/20.webp)
 
 ---
 
@@ -130,11 +130,11 @@ GMV、注文数、客単価、プラットフォーム構成、新規／既存�
 - 新店の立ち上がり曲線は？何か月で成熟店舗の水準に達しますか？
 - 販促の押し上げ効果と限界逓減は？どの店舗／カテゴリに投資を続ける価値がありますか？
 
-![チャネルの店舗あたり売上](assets/demo/channel/01.webp)
+![チャネルの店舗あたり売上](assets/demo/ja/channel/01.webp)
 
-![チャネルの新店立ち上がり](assets/demo/channel/10.webp)
+![チャネルの新店立ち上がり](assets/demo/ja/channel/10.webp)
 
-![チャネルの販促](assets/demo/channel/20.webp)
+![チャネルの販促](assets/demo/ja/channel/20.webp)
 
 ---
 

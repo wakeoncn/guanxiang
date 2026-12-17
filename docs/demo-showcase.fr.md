@@ -22,11 +22,11 @@ nouveaux/anciens clients, réachat, concentration par catégorie et par marque.
 - Quelles sont les différences de délai de livraison, de taux de retard et de taux d'annulation entre plateformes ?
 - Quelle est la répartition du nombre d'utilisateurs et de la contribution au GMV par fréquence de commande (1 / 2-3 / 4-5 / 6+) ?
 
-![Tendance e-commerce sur 24 mois](assets/demo/ecommerce/01.webp)
+![Tendance e-commerce sur 24 mois](assets/demo/fr/ecommerce/01.webp)
 
-![Comparaison de l'exécution des plateformes e-commerce](assets/demo/ecommerce/10.webp)
+![Comparaison de l'exécution des plateformes e-commerce](assets/demo/fr/ecommerce/10.webp)
 
-![Segmentation des utilisateurs e-commerce par fréquence](assets/demo/ecommerce/20.webp)
+![Segmentation des utilisateurs e-commerce par fréquence](assets/demo/fr/ecommerce/20.webp)
 
 ---
 
@@ -39,11 +39,11 @@ ruptures, coûts d'entreposage et exécution.
 - La part de valeur de stock des SKU A / B / C respecte-t-elle la loi 80/20 ?
 - Quels sont le taux de respect des dates d'engagement et la distribution des retards d'expédition ? Quels types de commandes concentrent les retards ?
 
-![Tendance des achats dans la chaîne d'approvisionnement](assets/demo/supply/01.webp)
+![Tendance des achats dans la chaîne d'approvisionnement](assets/demo/fr/supply/01.webp)
 
-![Stocks ABC de la chaîne d'approvisionnement](assets/demo/supply/10.webp)
+![Stocks ABC de la chaîne d'approvisionnement](assets/demo/fr/supply/10.webp)
 
-![Exécution de la chaîne d'approvisionnement](assets/demo/supply/20.webp)
+![Exécution de la chaîne d'approvisionnement](assets/demo/fr/supply/20.webp)
 
 ---
 
@@ -56,11 +56,11 @@ acquisition/attrition, réachat, RFM, entonnoir de prospects et visites.
 - Comment se présentent la segmentation ABC des clients et le RFM ? Dans quelles organisations se concentrent les clients à forte valeur ?
 - Quel est l'écart de taux de conversion selon la source des prospects ? La fréquence des visites est-elle corrélée à la conclusion des ventes ?
 
-![Tendance de l'atteinte des objectifs commerciaux](assets/demo/sales/01.webp)
+![Tendance de l'atteinte des objectifs commerciaux](assets/demo/fr/sales/01.webp)
 
-![Segmentation des clients commerciaux](assets/demo/sales/10.webp)
+![Segmentation des clients commerciaux](assets/demo/fr/sales/10.webp)
 
-![Conversion des visites commerciales](assets/demo/sales/20.webp)
+![Conversion des visites commerciales](assets/demo/fr/sales/20.webp)
 
 ---
 
@@ -73,11 +73,11 @@ OEE, taux de rendement, arrêts, maintenance et coûts matières.
 - Comment se présentent le taux de rendement et le Pareto des défauts ? Quels sont les principaux types de défauts ?
 - Comment se présentent l'OEE, les causes d'arrêt et l'effet de la maintenance ? La maintenance préventive réduit-elle les pannes ?
 
-![Tendance du volume de production](assets/demo/manufacturing/01.webp)
+![Tendance du volume de production](assets/demo/fr/manufacturing/01.webp)
 
-![Pareto de la qualité de production](assets/demo/manufacturing/10.webp)
+![Pareto de la qualité de production](assets/demo/fr/manufacturing/10.webp)
 
-![OEE de production](assets/demo/manufacturing/20.webp)
+![OEE de production](assets/demo/fr/manufacturing/20.webp)
 
 ---
 
@@ -90,11 +90,11 @@ marché, SOV, prix concurrents et efficacité des campagnes.
 - Comment évolue la part de la marque propre ? Quel est l'impact des baisses de prix des concurrents sur la part ?
 - Quelles sont les différences de ROI selon le type de campagne et le thème de contenu ? Comment planifier la suivante ?
 
-![ROI des canaux marketing](assets/demo/market/01.webp)
+![ROI des canaux marketing](assets/demo/fr/market/01.webp)
 
-![Part de marché de la marque](assets/demo/market/10.webp)
+![Part de marché de la marque](assets/demo/fr/market/10.webp)
 
-![Efficacité des campagnes marketing](assets/demo/market/20.webp)
+![Efficacité des campagnes marketing](assets/demo/fr/market/20.webp)
 
 ---
 
@@ -107,11 +107,11 @@ respect des délais des tâches, coûts de personnel, charge par poste et automa
 - Quelle est la durée moyenne d'approbation, où se situent les points de blocage et comment se répartissent les arriérés ?
 - Après amélioration du taux d'automatisation, de combien diminue la durée des processus ? Quels trois processus modifier en premier ?
 
-![Durée des approbations de travail](assets/demo/work/01.webp)
+![Durée des approbations de travail](assets/demo/fr/work/01.webp)
 
-![Charge de travail par poste](assets/demo/work/10.webp)
+![Charge de travail par poste](assets/demo/fr/work/10.webp)
 
-![Automatisation du travail](assets/demo/work/20.webp)
+![Automatisation du travail](assets/demo/fr/work/20.webp)
 
 ---
 
@@ -124,11 +124,11 @@ revenus/créances, attribution de la marge brute, charges et trésorerie.
 - La baisse de marge brute vient-elle de la structure des revenus, du prix d'achat ou des remises ? Quelle est la contribution de chaque facteur ?
 - Comment se présentent le DSO, le taux de recouvrement et la saisonnalité de la trésorerie ? Quels trois indicateurs surveiller en priorité ?
 
-![Balance âgée financière](assets/demo/finance/01.webp)
+![Balance âgée financière](assets/demo/fr/finance/01.webp)
 
-![Attribution de la marge brute financière](assets/demo/finance/10.webp)
+![Attribution de la marge brute financière](assets/demo/fr/finance/10.webp)
 
-![DSO financier](assets/demo/finance/20.webp)
+![DSO financier](assets/demo/fr/finance/20.webp)
 
 ---
 
@@ -141,11 +141,11 @@ ventes, rotation des stocks, promotions, conflits de canaux et choix d'emplaceme
 - Quelle est la courbe de montée en puissance des nouveaux magasins ? En combien de mois atteignent-ils le niveau d'un magasin mature ?
 - Quel est l'effet des promotions et leur rendement décroissant ? Quels magasins/catégories méritent de poursuivre les investissements ?
 
-![Production par magasin du canal](assets/demo/channel/01.webp)
+![Production par magasin du canal](assets/demo/fr/channel/01.webp)
 
-![Montée en puissance des nouveaux magasins du canal](assets/demo/channel/10.webp)
+![Montée en puissance des nouveaux magasins du canal](assets/demo/fr/channel/10.webp)
 
-![Promotions du canal](assets/demo/channel/20.webp)
+![Promotions du canal](assets/demo/fr/channel/20.webp)
 
 ---
 

@@ -24,11 +24,11 @@ customers, repeat purchase, and category/brand concentration.
 - What are the user counts and GMV contribution by order-frequency tier
   (1 / 2-3 / 4-5 / 6+)?
 
-![E-commerce 24-month trend](assets/demo/ecommerce/01.webp)
+![E-commerce 24-month trend](assets/demo/en/ecommerce/01.webp)
 
-![E-commerce platform fulfillment comparison](assets/demo/ecommerce/10.webp)
+![E-commerce platform fulfillment comparison](assets/demo/en/ecommerce/10.webp)
 
-![E-commerce user frequency tiers](assets/demo/ecommerce/20.webp)
+![E-commerce user frequency tiers](assets/demo/en/ecommerce/20.webp)
 
 ---
 
@@ -43,11 +43,11 @@ warehouse cost, and fulfillment.
 - What are the committed-date attainment rate and the shipment-delay distribution?
   Which order types account for most delays?
 
-![Supply chain purchasing trend](assets/demo/supply/01.webp)
+![Supply chain purchasing trend](assets/demo/en/supply/01.webp)
 
-![Supply chain ABC inventory](assets/demo/supply/10.webp)
+![Supply chain ABC inventory](assets/demo/en/supply/10.webp)
 
-![Supply chain fulfillment](assets/demo/supply/20.webp)
+![Supply chain fulfillment](assets/demo/en/supply/20.webp)
 
 ---
 
@@ -63,11 +63,11 @@ repeat purchase, RFM, lead funnel, and visits.
 - How large is the conversion-rate difference across lead sources? Is visit frequency
   positively correlated with closed deals?
 
-![Sales attainment trend](assets/demo/sales/01.webp)
+![Sales attainment trend](assets/demo/en/sales/01.webp)
 
-![Sales customer segmentation](assets/demo/sales/10.webp)
+![Sales customer segmentation](assets/demo/en/sales/10.webp)
 
-![Sales visit conversion](assets/demo/sales/20.webp)
+![Sales visit conversion](assets/demo/en/sales/20.webp)
 
 ---
 
@@ -82,11 +82,11 @@ downtime, maintenance, and material cost.
 - How are OEE, downtime causes, and maintenance effectiveness? Does preventive
   maintenance reduce failures?
 
-![Manufacturing output trend](assets/demo/manufacturing/01.webp)
+![Manufacturing output trend](assets/demo/en/manufacturing/01.webp)
 
-![Manufacturing quality Pareto](assets/demo/manufacturing/10.webp)
+![Manufacturing quality Pareto](assets/demo/en/manufacturing/10.webp)
 
-![Manufacturing OEE](assets/demo/manufacturing/20.webp)
+![Manufacturing OEE](assets/demo/en/manufacturing/20.webp)
 
 ---
 
@@ -100,11 +100,11 @@ pricing, and campaign efficiency.
 - How does ROI differ by campaign type/content theme? How should the next campaign be
   scheduled?
 
-![Marketing channel ROI](assets/demo/market/01.webp)
+![Marketing channel ROI](assets/demo/en/market/01.webp)
 
-![Marketing brand share](assets/demo/market/10.webp)
+![Marketing brand share](assets/demo/en/market/10.webp)
 
-![Marketing campaign efficiency](assets/demo/market/20.webp)
+![Marketing campaign efficiency](assets/demo/en/market/20.webp)
 
 ---
 
@@ -118,11 +118,11 @@ cost, position workload, and automation.
 - After automation coverage improves, how much does process time decrease? Which three
   processes should be changed first?
 
-![Work approval duration](assets/demo/work/01.webp)
+![Work approval duration](assets/demo/en/work/01.webp)
 
-![Work position workload](assets/demo/work/10.webp)
+![Work position workload](assets/demo/en/work/10.webp)
 
-![Work automation](assets/demo/work/20.webp)
+![Work automation](assets/demo/en/work/20.webp)
 
 ---
 
@@ -138,11 +138,11 @@ attribution, expenses, and cash flow.
 - What are DSO, collection rate, and cash-flow seasonality? Which three metrics should
   be tackled first?
 
-![Finance aging](assets/demo/finance/01.webp)
+![Finance aging](assets/demo/en/finance/01.webp)
 
-![Finance gross-margin attribution](assets/demo/finance/10.webp)
+![Finance gross-margin attribution](assets/demo/en/finance/10.webp)
 
-![Finance DSO](assets/demo/finance/20.webp)
+![Finance DSO](assets/demo/en/finance/20.webp)
 
 ---
 
@@ -157,11 +157,11 @@ turnover, promotions, channel conflict, and site selection.
 - How do promotions drive sales, and where does marginal return diminish? Which
   stores/categories are worth continued investment?
 
-![Channel store output](assets/demo/channel/01.webp)
+![Channel store output](assets/demo/en/channel/01.webp)
 
-![Channel new-store ramp](assets/demo/channel/10.webp)
+![Channel new-store ramp](assets/demo/en/channel/10.webp)
 
-![Channel promotions](assets/demo/channel/20.webp)
+![Channel promotions](assets/demo/en/channel/20.webp)
 
 ---
 
