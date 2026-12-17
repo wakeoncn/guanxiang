@@ -15,7 +15,7 @@ server-side, and the entire process is auditable.
 [8 data domain showcase](docs/demo-showcase.en.md) ·
 [Commercial edition / live demo](http://www.wakeon.cn/)
 
-![Web data Q&A portal home](docs/assets/screens/web-home.webp)
+![Web data Q&A portal home](docs/assets/screens/web-home.en.webp)
 
 ## Highlights
 
@@ -166,7 +166,7 @@ the open-source edition.
 For the full 8-domain demo databases, private deployment, and implementation support,
 visit [wakeon.cn](http://www.wakeon.cn/).
 
-![Admin dashboard](docs/assets/screens/admin-dashboard.webp)
+![Admin dashboard](docs/assets/screens/admin-dashboard.en.webp)
 
 ## Security model (summary)
 
