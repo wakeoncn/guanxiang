@@ -159,15 +159,15 @@ PERMISSION_CATEGORY_COLUMN=category
 
 ## 6. 广告与版权
 
-页脚广告默认来自 `http://www.wakeon.cn/ads.json`。后端 `/api/public/sponsor`
+页脚广告默认来自 `https://www.wakeon.cn/ads.json`。后端 `/api/public/sponsor`
 拉取、校验、缓存并回退；浏览器不直接访问外部域名，避免 CORS/CSP/混合内容问题。
 
 ```ini
 SPONSOR_ENABLED=true
-SPONSOR_ADS_URL=http://www.wakeon.cn/ads.json
+SPONSOR_ADS_URL=https://www.wakeon.cn/ads.json
 SPONSOR_CACHE_SECONDS=600
 SPONSOR_TIMEOUT_SECONDS=3
-COMMERCIAL_URL=http://www.wakeon.cn/
+COMMERCIAL_URL=https://www.wakeon.cn/
 COPYRIGHT_HOLDER=观象问数
 REPO_URL=https://github.com/wakeoncn/guanxiang
 ```

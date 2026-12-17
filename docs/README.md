@@ -2,6 +2,8 @@
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
+> 在线文档站 / Docs: [www.wakeon.cn/docs](https://www.wakeon.cn/docs/)
+
 | 文档 | 内容 |
 |---|---|
 | [从零启动](getting-started.md) | 空服务器到可登录、可问数 |

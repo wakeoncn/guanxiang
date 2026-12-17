@@ -175,17 +175,17 @@ einschränkend setzen (`governed=0`) oder nur Datenbereichsberechtigungen konfig
 
 ## 6. Werbung und Urheberrecht
 
-Die Werbung in der Fußzeile stammt standardmäßig von `http://www.wakeon.cn/ads.json`.
+Die Werbung in der Fußzeile stammt standardmäßig von `https://www.wakeon.cn/ads.json`.
 Das Backend ruft sie über `/api/public/sponsor` ab, validiert, cacht sie und greift bei
 Bedarf auf einen Rückfall zurück; der Browser greift nicht direkt auf die externe Domain
 zu, wodurch CORS-/CSP-/Mixed-Content-Probleme vermieden werden.
 
 ```ini
 SPONSOR_ENABLED=true
-SPONSOR_ADS_URL=http://www.wakeon.cn/ads.json
+SPONSOR_ADS_URL=https://www.wakeon.cn/ads.json
 SPONSOR_CACHE_SECONDS=600
 SPONSOR_TIMEOUT_SECONDS=3
-COMMERCIAL_URL=http://www.wakeon.cn/
+COMMERCIAL_URL=https://www.wakeon.cn/
 COPYRIGHT_HOLDER=观象问数
 REPO_URL=https://github.com/wakeoncn/guanxiang
 ```

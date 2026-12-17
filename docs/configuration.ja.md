@@ -158,15 +158,15 @@ PERMISSION_CATEGORY_COLUMN=category
 
 ## 6. 広告と著作権
 
-フッター広告はデフォルトで `http://www.wakeon.cn/ads.json` から取得します。バックエンドの `/api/public/sponsor` が
+フッター広告はデフォルトで `https://www.wakeon.cn/ads.json` から取得します。バックエンドの `/api/public/sponsor` が
 取得・検証・キャッシュ・フォールバックを行います。ブラウザが外部ドメインに直接アクセスすることはないため、CORS／CSP／混合コンテンツの問題を回避できます。
 
 ```ini
 SPONSOR_ENABLED=true
-SPONSOR_ADS_URL=http://www.wakeon.cn/ads.json
+SPONSOR_ADS_URL=https://www.wakeon.cn/ads.json
 SPONSOR_CACHE_SECONDS=600
 SPONSOR_TIMEOUT_SECONDS=3
-COMMERCIAL_URL=http://www.wakeon.cn/
+COMMERCIAL_URL=https://www.wakeon.cn/
 COPYRIGHT_HOLDER=观象问数
 REPO_URL=https://github.com/wakeoncn/guanxiang
 ```

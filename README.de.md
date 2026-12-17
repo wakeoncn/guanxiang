@@ -1,7 +1,8 @@
 # Guanxiang · Guanxiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
-> [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+
+> 主仓库 / Repository: [GitHub](https://github.com/wakeoncn/guanxiang) · Gitee 镜像 / Mirror: [gitee.com/wakeon/guanxiang](https://gitee.com/wakeon/guanxiang) · 文档 / Docs: [www.wakeon.cn/docs](https://www.wakeon.cn/docs/)
 
 **Stellen Sie Ihre Daten in einem Satz und erhalten Sie einen direkt weiterleitbaren Analysebericht.**
 
@@ -12,7 +13,7 @@ Berechtigungen werden serverseitig injiziert, und der gesamte Prozess ist auditi
 
 [中文](README.md) · [English](README.en.md) · [Schnellstart](docs/getting-started.de.md) ·
 [Konfiguration](docs/configuration.de.md) · [Demo der 8 Datenbereiche](docs/demo-showcase.de.md) ·
-[Kommerzielle Edition / Live-Demo](http://www.wakeon.cn/)
+[Kommerzielle Edition / Live-Demo](https://www.wakeon.cn/)
 
 ![Startseite des Web-Datenabfrageportals](docs/assets/screens/web-home.webp)
 
@@ -45,7 +46,7 @@ Berechtigungen werden serverseitig injiziert, und der gesamte Prozess ist auditi
 > Die Open-Source-Edition enthält **kein** Drittanbieter-SSO und **keine** der 8 privaten
 > Demo-Datenbanken. Screenshots und Beschreibungen der 8 Datenbereiche finden Sie unter
 > [docs/demo-showcase.de.md](docs/demo-showcase.de.md); die vollständige Demo-Umgebung
-> und Implementierungsleistungen unter [wakeon.cn](http://www.wakeon.cn/).
+> und Implementierungsleistungen unter [wakeon.cn](https://www.wakeon.cn/).
 
 ## Architektur
 
@@ -166,7 +167,7 @@ werden nicht mit der Open-Source-Edition ausgeliefert.
 **Vollständige Screenshots und Erläuterungen je Datenbereich:
 [docs/demo-showcase.de.md](docs/demo-showcase.de.md)**.
 Für die vollständige Demo-Datenbank mit 8 Datenbereichen, private Bereitstellung und
-Implementierungsunterstützung besuchen Sie [wakeon.cn](http://www.wakeon.cn/).
+Implementierungsunterstützung besuchen Sie [wakeon.cn](https://www.wakeon.cn/).
 
 ![Dashboard der Administrationskonsole](docs/assets/screens/admin-dashboard.webp)
 
@@ -206,6 +207,6 @@ veränderte Version als Netzwerkdienst angeboten wird, muss der entsprechende Qu
 gemäß Lizenz bereitgestellt werden. Die Software ist kostenlos; Implementierungsleistungen
 wie Installation und Bereitstellung, Datenanbindung, semantische Modellierung,
 Berechtigungskonfiguration und laufende Unterstützung werden nach Bedarf angeboten
-([wakeon.cn](http://www.wakeon.cn/)).
+([wakeon.cn](https://www.wakeon.cn/)).
 
 Copyright (C) 2026 Guanxiang (wakeon.cn).

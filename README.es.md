@@ -1,7 +1,8 @@
 # Guanxiang · Guanxiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
-> [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+
+> 主仓库 / Repository: [GitHub](https://github.com/wakeoncn/guanxiang) · Gitee 镜像 / Mirror: [gitee.com/wakeon/guanxiang](https://gitee.com/wakeon/guanxiang) · 文档 / Docs: [www.wakeon.cn/docs](https://www.wakeon.cn/docs/)
 
 **Haga una pregunta a los datos en una frase y obtenga un informe de análisis listo para reenviar.**
 
@@ -12,7 +13,7 @@ Todas las consultas son de solo lectura, los permisos se inyectan desde el servi
 el proceso es auditable.
 
 [English](README.en.md) · [Inicio rápido](docs/getting-started.es.md) · [Guía de configuración](docs/configuration.es.md) ·
-[Demostración de los 8 dominios de datos](docs/demo-showcase.es.md) · [Edición comercial / Demostración en línea](http://www.wakeon.cn/)
+[Demostración de los 8 dominios de datos](docs/demo-showcase.es.md) · [Edición comercial / Demostración en línea](https://www.wakeon.cn/)
 
 ![Página de inicio del portal web de consulta de datos](docs/assets/screens/web-home.webp)
 
@@ -44,7 +45,7 @@ el proceso es auditable.
 > La edición de código abierto **no incluye** SSO de terceros ni las 8 bases de datos de
 > demostración privadas. Las capturas y descripciones de los 8 dominios de datos están en
 > [docs/demo-showcase.es.md](docs/demo-showcase.es.md); el entorno de demostración completo
-> y los servicios de implementación están en [wakeon.cn](http://www.wakeon.cn/).
+> y los servicios de implementación están en [wakeon.cn](https://www.wakeon.cn/).
 
 ## Arquitectura
 
@@ -164,7 +165,7 @@ con la edición de código abierto.
 
 **Consulte todas las capturas y la descripción de cada dominio: [docs/demo-showcase.es.md](docs/demo-showcase.es.md)**.
 Para obtener la base de datos de demostración completa de los 8 dominios, el despliegue
-privado y el soporte de implementación, visite [wakeon.cn](http://www.wakeon.cn/).
+privado y el soporte de implementación, visite [wakeon.cn](https://www.wakeon.cn/).
 
 ![Panel de trabajo del panel de administración](docs/assets/screens/admin-dashboard.webp)
 
@@ -205,6 +206,6 @@ Puede usarla, modificarla y desplegarla en modo privado libremente; si ofrece un
 modificada como servicio de red, debe proporcionar el código fuente correspondiente según
 la licencia. El software es gratuito; los servicios de implementación —instalación y
 despliegue, incorporación de datos, modelado semántico, configuración de permisos y soporte
-continuo— se ofrecen según necesidad ([wakeon.cn](http://www.wakeon.cn/)).
+continuo— se ofrecen según necesidad ([wakeon.cn](https://www.wakeon.cn/)).
 
 Copyright (C) 2026 Guanxiang (wakeon.cn).

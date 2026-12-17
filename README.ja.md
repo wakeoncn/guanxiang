@@ -2,6 +2,8 @@
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
+> 主仓库 / Repository: [GitHub](https://github.com/wakeoncn/guanxiang) · Gitee 镜像 / Mirror: [gitee.com/wakeon/guanxiang](https://gitee.com/wakeon/guanxiang) · 文档 / Docs: [www.wakeon.cn/docs](https://www.wakeon.cn/docs/)
+
 **一文でデータに問いかけ、そのまま共有できる分析レポートを手に入れる。**
 
 Guanxiang は、プライベートデプロイ可能な企業向け AI データQ&A プラットフォームです。既存のデータベースに接続し、
@@ -9,7 +11,7 @@ Guanxiang は、プライベートデプロイ可能な企業向け AI データ
 権限はサーバー側で注入され、全プロセスを監査できます。
 
 [中文](README.md) · [English](README.en.md) · [クイックスタート](docs/getting-started.ja.md) · [設定ガイド](docs/configuration.ja.md) ·
-[8 大データドメインのデモ](docs/demo-showcase.ja.md) · [商用版 / オンラインデモ](http://www.wakeon.cn/)
+[8 大データドメインのデモ](docs/demo-showcase.ja.md) · [商用版 / オンラインデモ](https://www.wakeon.cn/)
 
 ![Web データQ&A クライアントのホーム画面](docs/assets/screens/web-home.webp)
 
@@ -30,7 +32,7 @@ Guanxiang は、プライベートデプロイ可能な企業向け AI データ
 
 > オープンソース版には**サードパーティ SSO は含まれず**、8 大プライベートデモデータベースも**含まれません**。
 > 8 大データドメインのスクリーンショットと説明は [docs/demo-showcase.ja.md](docs/demo-showcase.ja.md) を参照してください。
-> 完全なデモ環境と導入サービスは [wakeon.cn](http://www.wakeon.cn/) をご覧ください。
+> 完全なデモ環境と導入サービスは [wakeon.cn](https://www.wakeon.cn/) をご覧ください。
 
 ## アーキテクチャ
 
@@ -135,7 +137,7 @@ U_PW='<问数用户口令>' python scripts/create_admin.py \
 | 08 | チャネルと店舗 | 店舗あたり売上／坪効率、開店・閉店、販売動向、販促、チャネル衝突 |
 
 **完全なスクリーンショットとドメイン別の説明：[docs/demo-showcase.ja.md](docs/demo-showcase.ja.md)**。
-完全な 8 ドメインのデモデータベース、プライベートデプロイ、導入サポートが必要な場合は [wakeon.cn](http://www.wakeon.cn/) をご覧ください。
+完全な 8 ドメインのデモデータベース、プライベートデプロイ、導入サポートが必要な場合は [wakeon.cn](https://www.wakeon.cn/) をご覧ください。
 
 ![管理コンソールのダッシュボード](docs/assets/screens/admin-dashboard.webp)
 
@@ -168,6 +170,6 @@ cd backend && .venv/Scripts/python scripts/preflight.py --production
 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0）。
 自由に使用、変更、プライベートデプロイが可能です。変更版をネットワークサービスとして外部提供する場合は、ライセンスに従って
 対応するソースコードを提供する必要があります。ソフトウェアは無料です。インストール／デプロイ、データ接続、セマンティックモデリング、権限設定、継続サポートなどの導入サービスは
-必要に応じて提供します（[wakeon.cn](http://www.wakeon.cn/)）。
+必要に応じて提供します（[wakeon.cn](https://www.wakeon.cn/)）。
 
 Copyright (C) 2026 Guanxiang (wakeon.cn)。

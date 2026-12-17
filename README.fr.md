@@ -1,7 +1,8 @@
 # Guanxiang · Guanxiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
-> [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+
+> 主仓库 / Repository: [GitHub](https://github.com/wakeoncn/guanxiang) · Gitee 镜像 / Mirror: [gitee.com/wakeon/guanxiang](https://gitee.com/wakeon/guanxiang) · 文档 / Docs: [www.wakeon.cn/docs](https://www.wakeon.cn/docs/)
 
 **Posez une question à vos données en une phrase et obtenez un rapport d'analyse directement transférable.**
 
@@ -12,7 +13,7 @@ Toutes les requêtes sont en lecture seule, les permissions sont injectées côt
 l'ensemble du processus est auditable.
 
 [English](README.en.md) · [Démarrage rapide](docs/getting-started.fr.md) · [Tutoriel de configuration](docs/configuration.fr.md) ·
-[Démonstration des 8 domaines de données](docs/demo-showcase.fr.md) · [Édition commerciale / démonstration en ligne](http://www.wakeon.cn/)
+[Démonstration des 8 domaines de données](docs/demo-showcase.fr.md) · [Édition commerciale / démonstration en ligne](https://www.wakeon.cn/)
 
 ![Page d'accueil du portail Web d'interrogation des données](docs/assets/screens/web-home.webp)
 
@@ -28,7 +29,7 @@ l'ensemble du processus est auditable.
 
 > L'édition open source **n'inclut pas** de SSO tiers, ni les 8 grandes bases de démonstration privées.
 > Les captures d'écran et descriptions des 8 grands domaines de données sont dans [docs/demo-showcase.fr.md](docs/demo-showcase.fr.md) ;
-> pour l'environnement de démonstration complet et les services d'implémentation, voir [wakeon.cn](http://www.wakeon.cn/).
+> pour l'environnement de démonstration complet et les services d'implémentation, voir [wakeon.cn](https://www.wakeon.cn/).
 
 ## Architecture
 
@@ -126,7 +127,7 @@ Les captures proviennent de l'environnement de démonstration commercial ; toute
 | 08 | Canaux et magasins | Production par magasin/ventes au m², ouvertures et fermetures, rotation des ventes, promotions et conflits de canaux |
 
 **Voir les captures complètes et les descriptions détaillées par domaine : [docs/demo-showcase.fr.md](docs/demo-showcase.fr.md)**.
-Pour la base de démonstration complète des 8 domaines, le déploiement privé et le support d'implémentation, visitez [wakeon.cn](http://www.wakeon.cn/).
+Pour la base de démonstration complète des 8 domaines, le déploiement privé et le support d'implémentation, visitez [wakeon.cn](https://www.wakeon.cn/).
 
 ![Tableau de bord de la console d'administration](docs/assets/screens/admin-dashboard.webp)
 
@@ -162,6 +163,6 @@ fournissez une version modifiée en tant que service réseau, vous devez fournir
 source correspondant conformément à la licence. Le logiciel est gratuit ; les services
 d'implémentation (installation et déploiement, intégration des données, modélisation
 sémantique, configuration des permissions et support continu) sont fournis à la demande
-([wakeon.cn](http://www.wakeon.cn/)).
+([wakeon.cn](https://www.wakeon.cn/)).
 
 Copyright (C) 2026 Guanxiang (wakeon.cn).

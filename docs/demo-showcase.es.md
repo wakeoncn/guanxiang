@@ -6,7 +6,7 @@
 > **datos simulados**; solo sirven para mostrar métodos de análisis y la forma de los
 > informes. La base de datos de demostración no se distribuye con la edición de código
 > abierto. Si necesita el entorno de demostración completo, incorporación de datos y
-> servicios de implementación, visite [wakeon.cn](http://www.wakeon.cn/).
+> servicios de implementación, visite [wakeon.cn](https://www.wakeon.cn/).
 
 Cada dominio muestra 3 preguntas típicas y sus capturas correspondientes; la demostración
 completa de 8 dominios × 20 preguntas está disponible en la edición comercial.
@@ -173,4 +173,4 @@ promociones, conflictos de canal y ubicación.
 
 > ¿Necesita la base de datos de demostración completa de los 8 dominios, despliegue privado,
 > incorporación de datos, modelado semántico y configuración de permisos?
-> Visite [wakeon.cn](http://www.wakeon.cn/).
+> Visite [wakeon.cn](https://www.wakeon.cn/).

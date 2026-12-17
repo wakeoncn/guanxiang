@@ -173,17 +173,17 @@ par domaine de données.
 
 ## 6. Publicité et droits d'auteur
 
-La publicité du pied de page provient par défaut de `http://www.wakeon.cn/ads.json`. Le
+La publicité du pied de page provient par défaut de `https://www.wakeon.cn/ads.json`. Le
 backend `/api/public/sponsor` la récupère, la valide, la met en cache et gère le repli ;
 le navigateur n'accède jamais directement au domaine externe, ce qui évite les problèmes
 CORS/CSP/contenu mixte.
 
 ```ini
 SPONSOR_ENABLED=true
-SPONSOR_ADS_URL=http://www.wakeon.cn/ads.json
+SPONSOR_ADS_URL=https://www.wakeon.cn/ads.json
 SPONSOR_CACHE_SECONDS=600
 SPONSOR_TIMEOUT_SECONDS=3
-COMMERCIAL_URL=http://www.wakeon.cn/
+COMMERCIAL_URL=https://www.wakeon.cn/
 COPYRIGHT_HOLDER=观象问数
 REPO_URL=https://github.com/wakeoncn/guanxiang
 ```

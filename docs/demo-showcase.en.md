@@ -6,7 +6,7 @@
 > simulated data**, used only to illustrate analysis methods and report formats.
 > The demo databases are not distributed with the open-source edition. For the full
 > demo environment, data onboarding, and implementation services, visit
-> [wakeon.cn](http://www.wakeon.cn/).
+> [wakeon.cn](https://www.wakeon.cn/).
 
 Each domain shows 3 representative questions and the corresponding screenshots; the
 full 8 domains × 20 questions demo is available in the commercial edition.
@@ -167,4 +167,4 @@ turnover, promotions, channel conflict, and site selection.
 
 > Need the full 8-domain demo databases, private deployment, data onboarding, semantic
 > modeling, or permission configuration services? Visit
-> [wakeon.cn](http://www.wakeon.cn/).
+> [wakeon.cn](https://www.wakeon.cn/).

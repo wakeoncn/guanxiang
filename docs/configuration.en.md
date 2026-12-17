@@ -170,16 +170,16 @@ If you do not use row-level permissions, set the identity dimension to not tight
 
 ## 6. Ads and copyright
 
-Footer ads come from `http://www.wakeon.cn/ads.json` by default. The backend
+Footer ads come from `https://www.wakeon.cn/ads.json` by default. The backend
 `/api/public/sponsor` fetches, validates, caches, and falls back; the browser never
 accesses the external domain directly, avoiding CORS/CSP/mixed-content issues.
 
 ```ini
 SPONSOR_ENABLED=true
-SPONSOR_ADS_URL=http://www.wakeon.cn/ads.json
+SPONSOR_ADS_URL=https://www.wakeon.cn/ads.json
 SPONSOR_CACHE_SECONDS=600
 SPONSOR_TIMEOUT_SECONDS=3
-COMMERCIAL_URL=http://www.wakeon.cn/
+COMMERCIAL_URL=https://www.wakeon.cn/
 COPYRIGHT_HOLDER=观象问数
 REPO_URL=https://github.com/wakeoncn/guanxiang
 ```

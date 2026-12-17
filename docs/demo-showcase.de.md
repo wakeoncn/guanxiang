@@ -6,7 +6,7 @@
 > **ausschließlich simulierte Daten**; sie dienen nur der Darstellung von Analysemethoden
 > und Berichtsformen. Die Demo-Datenbank wird nicht mit der Open-Source-Edition
 > ausgeliefert. Für die vollständige Demo-Umgebung, Datenanbindung und
-> Implementierungsleistungen besuchen Sie [wakeon.cn](http://www.wakeon.cn/).
+> Implementierungsleistungen besuchen Sie [wakeon.cn](https://www.wakeon.cn/).
 
 Jeder Datenbereich zeigt 3 typische Fragen mit den zugehörigen Screenshots; die
 vollständige Demo mit 8 Datenbereichen × 20 Fragen lässt sich in der kommerziellen
@@ -174,4 +174,4 @@ Abverkauf, Lagerumschlag, Promotion, Kanalkonflikten und Standortwahl.
 > Sie benötigen die vollständige Demo-Datenbank mit 8 Datenbereichen, private
 > Bereitstellung, Datenanbindung, semantische Modellierung und Konfiguration der
 > Berechtigungen?
-> Besuchen Sie [wakeon.cn](http://www.wakeon.cn/).
+> Besuchen Sie [wakeon.cn](https://www.wakeon.cn/).

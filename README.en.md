@@ -1,7 +1,8 @@
 # Guanxiang Open
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
-> [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+
+> 主仓库 / Repository: [GitHub](https://github.com/wakeoncn/guanxiang) · Gitee 镜像 / Mirror: [gitee.com/wakeon/guanxiang](https://gitee.com/wakeon/guanxiang) · 文档 / Docs: [www.wakeon.cn/docs](https://www.wakeon.cn/docs/)
 
 **Ask your data in one sentence and get an analysis report you can forward as-is.**
 
@@ -13,7 +14,7 @@ server-side, and the entire process is auditable.
 [中文](README.md) · [Getting started](docs/getting-started.en.md) ·
 [Configuration guide](docs/configuration.en.md) ·
 [8 data domain showcase](docs/demo-showcase.en.md) ·
-[Commercial edition / live demo](http://www.wakeon.cn/)
+[Commercial edition / live demo](https://www.wakeon.cn/)
 
 ![Web data Q&A portal home](docs/assets/screens/web-home.en.webp)
 
@@ -44,7 +45,7 @@ server-side, and the entire process is auditable.
 > The open-source edition **does not include** third-party SSO, nor the 8 private demo
 > databases. Screenshots and descriptions of the 8 data domains are in
 > [docs/demo-showcase.en.md](docs/demo-showcase.en.md); for the full demo environment
-> and implementation services, see [wakeon.cn](http://www.wakeon.cn/).
+> and implementation services, see [wakeon.cn](https://www.wakeon.cn/).
 
 ## Architecture
 
@@ -164,7 +165,7 @@ the open-source edition.
 
 **Full screenshots and per-domain descriptions: [docs/demo-showcase.en.md](docs/demo-showcase.en.md)**.
 For the full 8-domain demo databases, private deployment, and implementation support,
-visit [wakeon.cn](http://www.wakeon.cn/).
+visit [wakeon.cn](https://www.wakeon.cn/).
 
 ![Admin dashboard](docs/assets/screens/admin-dashboard.en.webp)
 
@@ -201,6 +202,6 @@ modify, and self-host the software; if you provide a modified version as a netwo
 service, you must provide the corresponding source code under the license. The software
 is free; implementation services such as installation and deployment, data onboarding,
 semantic modeling, permission configuration, and ongoing support are available on demand
-([wakeon.cn](http://www.wakeon.cn/)).
+([wakeon.cn](https://www.wakeon.cn/)).
 
 Copyright (C) 2026 Guanxiang (wakeon.cn).

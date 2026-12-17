@@ -6,7 +6,7 @@
 > **toutes des données simulées**, destinées uniquement à illustrer les méthodes d'analyse et
 > la forme des rapports. Les bases de démonstration ne sont pas distribuées avec l'édition
 > open source. Pour l'environnement de démonstration complet, l'intégration des données et
-> les services d'implémentation, visitez [wakeon.cn](http://www.wakeon.cn/).
+> les services d'implémentation, visitez [wakeon.cn](https://www.wakeon.cn/).
 
 Chaque domaine présente 3 questions typiques et les captures correspondantes ; la
 démonstration complète 8 domaines × 20 questions est disponible dans l'édition commerciale.
@@ -151,4 +151,4 @@ ventes, rotation des stocks, promotions, conflits de canaux et choix d'emplaceme
 
 > Besoin de la base de démonstration complète des 8 domaines, d'un déploiement privé, de
 > l'intégration des données, de la modélisation sémantique et de la configuration des
-> permissions ? Visitez [wakeon.cn](http://www.wakeon.cn/).
+> permissions ? Visitez [wakeon.cn](https://www.wakeon.cn/).

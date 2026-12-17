@@ -173,17 +173,17 @@ restrictiva (`governed=0`) o configure solo permisos de dominio de datos.
 
 ## 6. Publicidad y derechos de autor
 
-La publicidad del pie de página proviene por defecto de `http://www.wakeon.cn/ads.json`.
+La publicidad del pie de página proviene por defecto de `https://www.wakeon.cn/ads.json`.
 El backend `/api/public/sponsor` la obtiene, valida, almacena en caché y aplica un respaldo;
 el navegador no accede directamente al dominio externo, lo que evita problemas de
 CORS/CSP/contenido mixto.
 
 ```ini
 SPONSOR_ENABLED=true
-SPONSOR_ADS_URL=http://www.wakeon.cn/ads.json
+SPONSOR_ADS_URL=https://www.wakeon.cn/ads.json
 SPONSOR_CACHE_SECONDS=600
 SPONSOR_TIMEOUT_SECONDS=3
-COMMERCIAL_URL=http://www.wakeon.cn/
+COMMERCIAL_URL=https://www.wakeon.cn/
 COPYRIGHT_HOLDER=观象问数
 REPO_URL=https://github.com/wakeoncn/guanxiang
 ```

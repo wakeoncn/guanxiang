@@ -2,6 +2,8 @@
 
 > [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
+> 主仓库 / Repository: [GitHub](https://github.com/wakeoncn/guanxiang) · Gitee 镜像 / Mirror: [gitee.com/wakeon/guanxiang](https://gitee.com/wakeon/guanxiang) · 文档 / Docs: [www.wakeon.cn/docs](https://www.wakeon.cn/docs/)
+
 **用一句话问数据，拿到可以直接转发的分析报告。**
 
 观象问数（Guanxiang）是一个可私有化部署的企业 AI 问数平台：接入现有数据库，
@@ -9,7 +11,7 @@
 全过程可审计。
 
 [English](README.en.md) · [快速开始](docs/getting-started.md) · [配置教程](docs/configuration.md) ·
-[8 大数据域演示](docs/demo-showcase.md) · [商业版 / 在线演示](http://www.wakeon.cn/)
+[8 大数据域演示](docs/demo-showcase.md) · [商业版 / 在线演示](https://www.wakeon.cn/)
 
 ![Web 问数端首页](docs/assets/screens/web-home.webp)
 
@@ -30,7 +32,7 @@
 
 > 开源版**不包含**第三方 SSO，也**不包含** 8 大私有演示数据库。
 > 8 大数据域的截图与文字说明见 [docs/demo-showcase.md](docs/demo-showcase.md)；
-> 完整演示环境与实施服务见 [wakeon.cn](http://www.wakeon.cn/)。
+> 完整演示环境与实施服务见 [wakeon.cn](https://www.wakeon.cn/)。
 
 ## 架构
 
@@ -135,7 +137,7 @@ U_PW='<问数用户口令>' python scripts/create_admin.py \
 | 08 | 渠道与门店 | 单店产出/坪效、开闭店、动销、促销与渠道冲突 |
 
 **查看完整截图与逐域文字说明：[docs/demo-showcase.md](docs/demo-showcase.md)**。
-需要完整 8 域演示库、私有化部署与实施支持，请访问 [wakeon.cn](http://www.wakeon.cn/)。
+需要完整 8 域演示库、私有化部署与实施支持，请访问 [wakeon.cn](https://www.wakeon.cn/)。
 
 ![管理端工作台](docs/assets/screens/admin-dashboard.webp)
 
@@ -168,6 +170,6 @@ cd backend && .venv/Scripts/python scripts/preflight.py --production
 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0）。
 可自由使用、修改、私有化部署；将修改版作为网络服务对外提供时，需按许可证提供
 对应源码。软件免费；安装部署、数据接入、语义建模、权限配置与持续支持等实施服务
-按需提供（[wakeon.cn](http://www.wakeon.cn/)）。
+按需提供（[wakeon.cn](https://www.wakeon.cn/)）。
 
 Copyright (C) 2026 观象问数 (wakeon.cn)。

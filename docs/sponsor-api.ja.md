@@ -23,10 +23,10 @@ GET /api/public/sponsor
       "title": "需要开箱即用的 8 大经营数据域？",
       "body": "私有化部署、数据接入、语义建模、权限配置与持续支持，按需交付。",
       "cta": "访问 wakeon.cn",
-      "url": "http://www.wakeon.cn/"
+      "url": "https://www.wakeon.cn/"
     }
   ],
-  "commercial_url": "http://www.wakeon.cn/",
+  "commercial_url": "https://www.wakeon.cn/",
   "copyright": {
     "holder": "观象问数",
     "year": 2026,
@@ -57,7 +57,7 @@ GET /api/public/sponsor
       "title": "需要开箱即用的 8 大经营数据域？",
       "body": "私有化部署、数据接入、语义建模、权限配置与持续支持，按需交付。",
       "cta": "访问 wakeon.cn",
-      "url": "http://www.wakeon.cn/"
+      "url": "https://www.wakeon.cn/"
     }
   ]
 }
@@ -70,10 +70,10 @@ GET /api/public/sponsor
 
 ```ini
 SPONSOR_ENABLED=true
-SPONSOR_ADS_URL=http://www.wakeon.cn/ads.json
+SPONSOR_ADS_URL=https://www.wakeon.cn/ads.json
 SPONSOR_CACHE_SECONDS=600
 SPONSOR_TIMEOUT_SECONDS=3
-COMMERCIAL_URL=http://www.wakeon.cn/
+COMMERCIAL_URL=https://www.wakeon.cn/
 COPYRIGHT_HOLDER=观象问数
 REPO_URL=https://github.com/wakeoncn/guanxiang
 ```
