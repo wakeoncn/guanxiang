@@ -63,7 +63,7 @@ MAX_ASKS_PER_DAY = 50
 MAX_DOMAINS_PER_THREAD = 4
 
 # 提问频率（按用户）；每日总量与并发数走数据库计数（多进程下仍准确）
-_ask_limiter = RateLimiter(5, 600)
+_ask_limiter = RateLimiter(config.WEB_ASK_LIMIT, config.WEB_ASK_WINDOW_SECONDS)
 _filter_limiter = RateLimiter(30, 60)
 _report_limiter = RateLimiter(60, 60)
 _retry_limiter = RateLimiter(10, 600)

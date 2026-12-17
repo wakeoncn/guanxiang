@@ -88,6 +88,9 @@ IS_PRODUCTION = APP_ENV == "production"
 # ---- Web 问数端（复用管理员账号 + HttpOnly Cookie 会话）----
 WEB_BASE_URL = _env("WEB_BASE_URL", "http://127.0.0.1:5175").rstrip("/")
 WEB_SESSION_TTL_SECONDS = int(_env("WEB_SESSION_TTL_SECONDS", "43200") or "43200")
+# Per-user new-analysis quota (anti-abuse). Raise only for controlled local batches.
+WEB_ASK_LIMIT = _int_env("WEB_ASK_LIMIT", 5, minimum=1)
+WEB_ASK_WINDOW_SECONDS = _int_env("WEB_ASK_WINDOW_SECONDS", 600, minimum=1)
 COOKIE_SECURE = _env("COOKIE_SECURE", "false").lower() in {"1", "true", "yes", "on"}
 
 # ---- 行级权限：业务范围表/列映射 ----
