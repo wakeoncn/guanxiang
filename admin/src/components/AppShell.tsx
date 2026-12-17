@@ -46,7 +46,7 @@ export default function AppShell({
     setDrawerOpen(false)
   }
 
-  const title = nav.find((item) => item.key === page)?.label ?? tr("观象问数")
+  const title = tr(nav.find((item) => item.key === page)?.label ?? "观象问数")
 
   return (
     <div className="app-shell">
@@ -58,7 +58,7 @@ export default function AppShell({
         <nav className="sidebar-nav">
           {groupNav(nav).map((group) => (
             <div className="nav-group" key={group.label}>
-              <div className="nav-group-label">{group.label}</div>
+              <div className="nav-group-label">{tr(group.label)}</div>
               {group.items.map((item) => (
                 <button
                   type="button"
@@ -67,7 +67,7 @@ export default function AppShell({
                   aria-current={page === item.key ? 'page' : undefined}
                   onClick={() => navigate(item.key)}
                 >
-                  {item.label}
+                  {tr(item.label)}
                 </button>
               ))}
             </div>
@@ -88,7 +88,7 @@ export default function AppShell({
           <h1 className="topbar-title">{title}</h1>
           <div className="topbar-actions">
             <LanguageSwitcher />
-            <span className="topbar-role">{roleName}</span>
+            <span className="topbar-role">{tr(roleName)}</span>
             <button type="button" className="btn btn-ghost" onClick={onLogout}>
               {tr("退出")}
             </button>

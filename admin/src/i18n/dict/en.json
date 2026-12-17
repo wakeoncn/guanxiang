@@ -571,7 +571,7 @@
   "管理员登录名": "Administrator login name",
   "管理员表单": "Administrator form",
   "管理员角色": "Administrator role",
-  "管理员账号": "Administrator account",
+  "管理员账号": "Admin accounts",
   "管理员账号列表": "Administrator account list",
   "管理员账号未加载，请查看上方提示后重试": "Administrator accounts not loaded. Check the notice above and try again.",
   "管理员锁定": "Administrator lock",
@@ -774,5 +774,18 @@
   "需要开箱即用的 8 大经营数据域？": "Need eight ready-to-use business data domains?",
   "私有化部署、数据接入、语义建模、权限配置与持续支持，按需交付。": "Private deployment, data onboarding, semantic modeling, permission configuration, and ongoing support, delivered as needed.",
   "访问 wakeon.cn": "Visit wakeon.cn",
-  "如 AI助手-数据库分析": "e.g. AI Assistant - Database analysis"
+  "如 AI助手-数据库分析": "e.g. AI Assistant - Database analysis",
+  "总览": "Overview",
+  "数据管理": "Data management",
+  "权限与用户": "Permissions & users",
+  "安全与审计": "Security & audit",
+  "自助查询": "Self-service query",
+  "工作台": "Dashboard",
+  "数据域与语义层": "Domains & semantic layer",
+  "业务记忆": "Business memory",
+  "权限规则": "Permission rules",
+  "用户与组织": "Users & organization",
+  "审批中心": "Approvals",
+  "API 密钥": "API keys",
+  "系统管理员": "System administrator"
 }

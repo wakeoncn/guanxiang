@@ -47,9 +47,9 @@ export default function SiteFooter() {
       {ad && (
         <aside className="footer-ad" aria-label={tr("商业版信息")}>
           <div className="footer-ad-copy">
-            <span className="footer-ad-eyebrow">{ad.eyebrow || tr("商业版")}</span>
-            <strong>{ad.title}</strong>
-            {ad.body && <p>{ad.body}</p>}
+            <span className="footer-ad-eyebrow">{tr(ad.eyebrow) || tr("商业版")}</span>
+            <strong>{tr(ad.title)}</strong>
+            {ad.body && <p>{tr(ad.body)}</p>}
           </div>
           <a
             className="btn btn-ghost"
@@ -57,12 +57,12 @@ export default function SiteFooter() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            {ad.cta || tr("了解商业版")}
+            {tr(ad.cta) || tr("了解商业版")}
           </a>
         </aside>
       )}
       <div className="footer-meta">
-        <span>© {copyright.year} {copyright.holder}</span>
+        <span>© {copyright.year} {tr(copyright.holder)}</span>
         <a href={commercialUrl} target="_blank" rel="noopener noreferrer">
           wakeon.cn
         </a>
